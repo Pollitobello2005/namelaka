@@ -79,6 +79,14 @@ const drinks: Drink[] = [
         image: "/matcha_drink_1769662602503.png",
         category: "matcha",
     },
+    {
+        id: "agua-fresca",
+        name: "Agua Fresca",
+        description: "agua fresca natural del día",
+        price: 35,
+        image: "/cafe_drink_1769662634728.png",
+        category: "aguas",
+    },
 ];
 
 const categories = [
@@ -86,6 +94,7 @@ const categories = [
     { id: "cafe", name: "Café" },
     { id: "matcha", name: "Matcha" },
     { id: "specialty", name: "Especialidad" },
+    { id: "aguas", name: "Aguas Frescas" },
 ];
 
 export default function BebidasPage() {
@@ -180,8 +189,9 @@ export default function BebidasPage() {
                                     className="object-contain drop-shadow-2xl group-hover:scale-110 transition-transform duration-700"
                                 />
                             </div>
-                            <h3 className="font-serif text-lg sm:text-xl font-bold text-[#3d3029] mb-1 sm:mb-2 line-clamp-1">{drink.name}</h3>
-                            <p className="font-sans text-[11px] sm:text-xs text-[#8A6C5F] tracking-wide uppercase font-light line-clamp-2">{drink.description}</p>
+                            <h3 className="font-serif text-base sm:text-lg font-bold text-[#3d3029] mb-1 line-clamp-2">{drink.name}</h3>
+                            <p className="font-sans text-[11px] sm:text-xs text-[#8A6C5F] tracking-wide uppercase font-light line-clamp-2 mb-2">{drink.description}</p>
+                            <p className="font-serif text-base sm:text-lg font-bold text-[#CFA38A]">${drink.price}</p>
                         </div>
                     ))}
                 </div>

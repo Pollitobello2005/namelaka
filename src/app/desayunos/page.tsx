@@ -16,18 +16,10 @@ interface Product {
 const products: Product[] = [
     // Hotcakes
     {
-        id: "hotcakes-clasicos",
-        name: "Hotcakes Clásicos",
-        description: "2 hotcakes esponjosos con miel y 1 topping incluido",
-        price: 65,
-        image: "/crepas_hotcakes_premium_mix_1770154216864.png",
-        category: "hotcakes",
-    },
-    {
         id: "hotcakes-mini",
         name: "Mini Hotcakes",
-        description: "Deliciosa porción de mini hotcakes con 1 topping",
-        price: 55,
+        description: "12 piezas de mini hotcakes esponjosos con tu topping favorito",
+        price: 85,
         image: "/crepas_hotcakes_premium_mix_1770154216864.png",
         category: "hotcakes",
     },
@@ -35,8 +27,8 @@ const products: Product[] = [
     {
         id: "crepa-personalizada",
         name: "Crepa Personalizada",
-        description: "Crepa recién hecha con tu sabor y topping favorito",
-        price: 75,
+        description: "Crepa recién hecha con 2 ingredientes a tu elección",
+        price: 60,
         image: "/crepas_hotcakes_premium_mix_1770154216864.png",
         category: "crepas",
     },
@@ -132,8 +124,9 @@ export default function DesayunosPage() {
                                     className="object-contain drop-shadow-2xl group-hover:scale-110 transition-transform duration-700"
                                 />
                             </div>
-                            <h3 className="font-serif text-lg sm:text-xl font-bold text-[#3d3029] mb-1 sm:mb-2 line-clamp-1">{product.name}</h3>
-                            <p className="font-sans text-[11px] sm:text-xs text-[#8A6C5F] tracking-wide uppercase font-light line-clamp-2">{product.description}</p>
+                            <h3 className="font-serif text-base sm:text-lg font-bold text-[#3d3029] mb-1 line-clamp-2">{product.name}</h3>
+                            <p className="font-sans text-[11px] sm:text-xs text-[#8A6C5F] tracking-wide uppercase font-light line-clamp-2 mb-2">{product.description}</p>
+                            <p className="font-serif text-base sm:text-lg font-bold text-[#CFA38A]">\${product.price}</p>
                         </div>
                     ))}
                 </div>

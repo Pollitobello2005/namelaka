@@ -259,8 +259,9 @@ export default function FrapuchinosPage() {
                                     className="object-contain drop-shadow-2xl group-hover:scale-110 transition-transform duration-700"
                                 />
                             </div>
-                            <h3 className="font-serif text-lg sm:text-xl font-bold text-[#3d3029] mb-1 sm:mb-2 line-clamp-2">{frappe.name}</h3>
-                            <p className="font-sans text-[11px] sm:text-xs text-[#8A6C5F] tracking-wide uppercase font-light line-clamp-2">{frappe.description}</p>
+                            <h3 className="font-serif text-base sm:text-lg font-bold text-[#3d3029] mb-1 line-clamp-2">{frappe.name}</h3>
+                            <p className="font-sans text-[11px] sm:text-xs text-[#8A6C5F] tracking-wide uppercase font-light line-clamp-2 mb-2">{frappe.description}</p>
+                            <p className="font-serif text-base sm:text-lg font-bold text-[#CFA38A]">\${frappe.price}</p>
                         </div>
                     ))}
                 </div>

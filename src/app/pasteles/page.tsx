@@ -15,6 +15,70 @@ interface Cake {
 
 const cakes: Cake[] = [
     {
+        id: "plebes",
+        name: "Pastel Plebes",
+        description: "pastel favorito de la casa, receta especial namelaka",
+        price: 70,
+        image: "/chocolate_cake_1770153776260.png",
+        category: "clasico",
+    },
+    {
+        id: "chocolate",
+        name: "Pastel de Chocolate",
+        description: "pastel de chocolate amargo e intenso",
+        price: 80,
+        image: "/chocolate_cake_1770153776260.png",
+        category: "chocolate",
+    },
+    {
+        id: "chocolate-turin",
+        name: "Pastel de Chocolate Turín",
+        description: "capas de crepas con delicioso chocolate Turín",
+        price: 85,
+        image: "/crepas_turin_cake_1770153842312.png",
+        category: "chocolate",
+    },
+    {
+        id: "zanahoria",
+        name: "Pastel de Zanahoria",
+        description: "pastel de zanahoria con nueces y frosting de queso",
+        price: 70,
+        image: "/pastel_zanahoria_real.jpeg",
+        category: "clasico",
+    },
+    {
+        id: "galletas",
+        name: "Pastel de Galletas",
+        description: "pastel cremoso de galletas con capas de queso",
+        price: 70,
+        image: "/pastel_galletas_real.jpeg",
+        category: "clasico",
+    },
+    {
+        id: "cheesecake-turin",
+        name: "Cheesecake de Turín",
+        description: "cremoso cheesecake con chocolate premium Turín",
+        price: 85,
+        image: "/cheesecake_nuez_chocolate_1770153824273.png",
+        category: "cheesecake",
+    },
+    {
+        id: "cheesecake-zarzamora",
+        name: "Cheesecake de Zarzamora",
+        description: "cremoso cheesecake con mermelada de zarzamora",
+        price: 70,
+        image: "/cheesecake_zarzamora_real.jpeg",
+        category: "cheesecake",
+    },
+    {
+        id: "cheesecake-chispas",
+        name: "Cheesecake de Chispas",
+        description: "cheesecake suave con chispas de chocolate",
+        price: 70,
+        image: "/cheesecake_frambuesa_1770153807007.png",
+        category: "cheesecake",
+    },
+    {
         id: "tres-leches",
         name: "Tres Leches",
         description: "bizcocho empapado en tres leches tradicional",
@@ -27,88 +91,8 @@ const cakes: Cake[] = [
         name: "Red Velvet",
         description: "terciopelo rojo con suave crema de queso",
         price: 65,
-        image: "/red_velvet_cake_1769662968271.png",
+        image: "/red_velvet_real.jpeg",
         category: "clasico",
-    },
-    {
-        id: "zanahoria",
-        name: "Zanahoria",
-        description: "pastel de zanahoria con nueces y frosting de queso",
-        price: 60,
-        image: "/carrot_cake_1770153761380.png",
-        category: "clasico",
-    },
-    {
-        id: "chocolate",
-        name: "Chocolate",
-        description: "pastel de chocolate amargo e intenso",
-        price: 70,
-        image: "/chocolate_cake_1770153776260.png",
-        category: "chocolate",
-    },
-    {
-        id: "cheesecake-zarzamora",
-        name: "Cheesecake de Zarzamora",
-        description: "cremoso cheesecake con mermelada de zarzamora",
-        price: 65,
-        image: "/cheesecake_zarzamora_1770153791946.png",
-        category: "cheesecake",
-    },
-    {
-        id: "cheesecake-frambuesa",
-        name: "Cheesecake de Frambuesa",
-        description: "cheesecake suave con reducción de frambuesa fresca",
-        price: 70,
-        image: "/cheesecake_frambuesa_1770153807007.png",
-        category: "cheesecake",
-    },
-    {
-        id: "cheesecake-nuez-chocolate",
-        name: "Cheesecake de Nuez con Chocolate",
-        description: "cheesecake con trozos de nuez y espiral de chocolate",
-        price: 75,
-        image: "/cheesecake_nuez_chocolate_1770153824273.png",
-        category: "cheesecake",
-    },
-    {
-        id: "crepas-turin",
-        name: "Pastel de Crepas de Turín",
-        description: "capas de crepas con delicioso chocolate Turín",
-        price: 85,
-        image: "/crepas_turin_cake_1770153842312.png",
-        category: "chocolate",
-    },
-    {
-        id: "brownies",
-        name: "Brownies",
-        description: "fudge de chocolate con trozos de nuez",
-        price: 45,
-        image: "/brownie_cake_1769662956336.png",
-        category: "chocolate",
-    },
-    {
-        id: "flan",
-        name: "Flan",
-        description: "flan napolitano tradicional horneado",
-        price: 50,
-        image: "/flan_napolitano_1770153859502.png",
-        category: "clasico",
-    },
-    {
-        id: "matilda",
-        name: "Matilda",
-        description: "chocolate intenso estilo película",
-        price: 70,
-        image: "/chocolate_cake_1770153776260.png",
-        category: "chocolate",
-    },
-    {
-        id: "tortuga",
-        name: "Tortuga",
-        description: "chocolate con nuez caramelizada",
-        price: 75,
-        image: "/chocolate_cake_1770153776260.png",
-        category: "chocolate",
     },
 ];
 
@@ -199,8 +183,9 @@ export default function PastelesPage() {
                                     className="object-contain drop-shadow-2xl group-hover:scale-110 transition-transform duration-700"
                                 />
                             </div>
-                            <h3 className="font-serif text-lg sm:text-xl font-bold text-[#3d3029] mb-1 sm:mb-2 line-clamp-1">{cake.name}</h3>
-                            <p className="font-sans text-[11px] sm:text-xs text-[#8A6C5F] tracking-wide uppercase font-light line-clamp-2">{cake.description}</p>
+                            <h3 className="font-serif text-base sm:text-lg font-bold text-[#3d3029] mb-1 line-clamp-2">{cake.name}</h3>
+                            <p className="font-sans text-[11px] sm:text-xs text-[#8A6C5F] tracking-wide uppercase font-light line-clamp-2 mb-2">{cake.description}</p>
+                            <p className="font-serif text-base sm:text-lg font-bold text-[#CFA38A]">${cake.price}</p>
                         </div>
                     ))}
                 </div>

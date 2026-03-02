@@ -27,6 +27,8 @@ const toppingsNormales = [
 
 // Extras especiales
 const extrasEspeciales = [
+    { name: "Brownies", price: 30 },
+    { name: "Flan Napolitano", price: 55 },
     { name: "Palitos de Nutella", price: 15 },
     { name: "KitKat", price: 20 },
     { name: "Ferrero", price: 25 },
@@ -134,7 +136,8 @@ export default function ExtrasPage() {
                     <div className="flex flex-wrap justify-center gap-3 sm:gap-4">
                         {extrasEspeciales.map((extra) => (
                             <div key={extra.name} className="bg-white px-4 sm:px-6 py-4 sm:py-5 rounded-2xl sm:rounded-3xl shadow-sm border border-[#E0D9CF]/40 text-center min-w-[120px] sm:min-w-[140px] hover:shadow-md transition-shadow">
-                                <p className="font-serif text-sm sm:text-base font-bold text-[#3d3029]">{extra.name}</p>
+                                <p className="font-serif text-sm sm:text-base font-bold text-[#3d3029] mb-1">{extra.name}</p>
+                                <p className="font-serif text-sm sm:text-base font-bold text-[#CFA38A]">${extra.price}</p>
                             </div>
                         ))}
                     </div>

@@ -17,50 +17,50 @@ const products: Product[] = [
     // Fresas con Crema
     {
         id: "fresas-chicas",
-        name: "Fresas con Crema (Chicas)",
+        name: "Fresas con Crema Chicas",
         description: "Copa pequeña de fresas frescas con crema",
-        price: 45,
+        price: 85,
         image: "/fresas_con_crema_sizes_mix_1770154006752.png",
         category: "fresas",
     },
     {
         id: "fresas-medianas",
-        name: "Fresas con Crema (Medianas)",
+        name: "Fresas con Crema Medianas",
         description: "Copa mediana de fresas frescas con crema",
-        price: 65,
+        price: 95,
         image: "/fresas_con_crema_sizes_mix_1770154006752.png",
         category: "fresas",
     },
     {
         id: "fresas-grandes",
-        name: "Fresas con Crema (Grandes)",
+        name: "Fresas con Crema Grandes",
         description: "Copa grande de fresas frescas con crema",
-        price: 85,
+        price: 110,
         image: "/fresas_con_crema_sizes_mix_1770154006752.png",
         category: "fresas",
     },
     {
-        id: "fresas-chocolate",
-        name: "Fresas con Chocolate",
-        description: "Fresas premium bañadas en chocolate",
-        price: 75,
-        image: "/fresas_con_chocolate_premium_1770154041928.png",
+        id: "fresas-jumbo",
+        name: "Fresas Jumbo para Compartir",
+        description: "Porción jumbo de fresas con crema para compartir",
+        price: 150,
+        image: "/fresas_con_crema_sizes_mix_1770154006752.png",
         category: "fresas",
     },
     // Biónicos
     {
-        id: "bionico-frutos-rojos",
-        name: "Biónico de Frutos Rojos",
-        description: "Solo berries (fresa, azul, frambuesa) con crema",
-        price: 95,
+        id: "bionico-clasico",
+        name: "Biónico",
+        description: "Mezcla de frutas de temporada con crema y granola",
+        price: 70,
         image: "/bionico_frutos_rojos_mix_1770154025337.png",
         category: "bionico",
     },
     {
-        id: "bionico-fruta-variada",
-        name: "Biónico de Fruta Variada",
-        description: "Mezcla de frutas de temporada con crema",
-        price: 85,
+        id: "bionico-frutos-rojos",
+        name: "Biónico de Frutos Rojos",
+        description: "Solo berries (fresa, zarzamora, frambuesa) con crema",
+        price: 90,
         image: "/bionico_frutos_rojos_mix_1770154025337.png",
         category: "bionico",
     },
@@ -156,8 +156,9 @@ export default function AntojitosPage() {
                                     className="object-contain drop-shadow-2xl group-hover:scale-110 transition-transform duration-700"
                                 />
                             </div>
-                            <h3 className="font-serif text-lg sm:text-xl font-bold text-[#3d3029] mb-1 sm:mb-2 line-clamp-1">{product.name}</h3>
-                            <p className="font-sans text-[11px] sm:text-xs text-[#8A6C5F] tracking-wide uppercase font-light line-clamp-2">{product.description}</p>
+                            <h3 className="font-serif text-base sm:text-lg font-bold text-[#3d3029] mb-1 line-clamp-2">{product.name}</h3>
+                            <p className="font-sans text-[11px] sm:text-xs text-[#8A6C5F] tracking-wide uppercase font-light line-clamp-2 mb-2">{product.description}</p>
+                            <p className="font-serif text-base sm:text-lg font-bold text-[#CFA38A]">${product.price}</p>
                         </div>
                     ))}
                 </div>

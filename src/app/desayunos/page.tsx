@@ -20,7 +20,7 @@ const products: Product[] = [
         name: "Mini Hotcakes",
         description: "12 piezas de mini hotcakes esponjosos con tu topping favorito",
         price: 85,
-        image: "/crepas_hotcakes_premium_mix_1770154216864.png",
+        image: "/hotcakes_nobg.png",
         category: "hotcakes",
     },
     // Crepas
@@ -29,7 +29,7 @@ const products: Product[] = [
         name: "Crepa Personalizada",
         description: "Crepa recién hecha con 2 ingredientes a tu elección",
         price: 60,
-        image: "/crepas_hotcakes_premium_mix_1770154216864.png",
+        image: "/crepas_nobg.png",
         category: "crepas",
     },
 ];

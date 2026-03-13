@@ -20,7 +20,7 @@ const drinks: Drink[] = [
         name: "Matcha",
         description: "té verde japonés cremoso",
         price: 65,
-        image: "/matcha_drink_1769662602503.png",
+        image: "/bebida_matcha_nobg.png",
         category: "matcha",
     },
     {
@@ -28,7 +28,7 @@ const drinks: Drink[] = [
         name: "Taro",
         description: "leche con taro morado",
         price: 60,
-        image: "/taro_drink_1769662618094.png",
+        image: "/bebida_taro_nobg.png",
         category: "specialty",
     },
     {
@@ -36,7 +36,7 @@ const drinks: Drink[] = [
         name: "Café",
         description: "café americano clásico",
         price: 35,
-        image: "/cafe_drink_1769662634728.png",
+        image: "/bebida_cafe_nobg.png",
         category: "cafe",
     },
     {
@@ -44,7 +44,7 @@ const drinks: Drink[] = [
         name: "Latte",
         description: "espresso con leche cremosa",
         price: 50,
-        image: "/latte_namelaka_1769662647663.png",
+        image: "/bebida_latte_nobg.png",
         category: "cafe",
     },
     {
@@ -52,7 +52,7 @@ const drinks: Drink[] = [
         name: "Cold Brew",
         description: "café frío infusionado 12 horas",
         price: 55,
-        image: "/cold_brew_drink_1769662659817.png",
+        image: "/bebida_coldbrew_nobg.png",
         category: "cafe",
     },
     {
@@ -60,7 +60,7 @@ const drinks: Drink[] = [
         name: "Afogato",
         description: "espresso sobre helado de vainilla",
         price: 70,
-        image: "/afogato_drink_1769662686405.png",
+        image: "/bebida_afogato_nobg.png",
         category: "specialty",
     },
     {
@@ -68,7 +68,7 @@ const drinks: Drink[] = [
         name: "Matcha con Coco",
         description: "matcha con leche de coco",
         price: 70,
-        image: "/matcha_drink_1769662602503.png",
+        image: "/bebida_matcha_coco_nobg.png",
         category: "matcha",
     },
     {
@@ -76,7 +76,7 @@ const drinks: Drink[] = [
         name: "Matcha Strawberry",
         description: "matcha con fresa fresca",
         price: 75,
-        image: "/matcha_drink_1769662602503.png",
+        image: "/bebida_matcha_fresa_nobg.png",
         category: "matcha",
     },
     {
@@ -84,7 +84,7 @@ const drinks: Drink[] = [
         name: "Agua Fresca",
         description: "agua fresca natural del día",
         price: 35,
-        image: "/cafe_drink_1769662634728.png",
+        image: "/bebida_agua_fresca_nobg.png",
         category: "aguas",
     },
 ];

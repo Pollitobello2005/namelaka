@@ -15,19 +15,11 @@ interface Cake {
 
 const cakes: Cake[] = [
     {
-        id: "plebes",
-        name: "Pastel Plebes",
-        description: "pastel favorito de la casa, receta especial namelaka",
-        price: 70,
-        image: "/chocolate_cake_1770153776260.png",
-        category: "clasico",
-    },
-    {
         id: "chocolate",
         name: "Pastel de Chocolate",
         description: "pastel de chocolate amargo e intenso",
         price: 80,
-        image: "/chocolate_cake_1770153776260.png",
+        image: "/pastel_chocolate_nobg.png",
         category: "chocolate",
     },
     {
@@ -35,7 +27,7 @@ const cakes: Cake[] = [
         name: "Pastel de Chocolate Turín",
         description: "capas de crepas con delicioso chocolate Turín",
         price: 85,
-        image: "/crepas_turin_cake_1770153842312.png",
+        image: "/pastel_chocolate_turin_nobg.png",
         category: "chocolate",
     },
     {
@@ -43,7 +35,7 @@ const cakes: Cake[] = [
         name: "Pastel de Zanahoria",
         description: "pastel de zanahoria con nueces y frosting de queso",
         price: 70,
-        image: "/pastel_zanahoria_real.jpeg",
+        image: "/pastel_zanahoria_sinf.png",
         category: "clasico",
     },
     {
@@ -51,7 +43,7 @@ const cakes: Cake[] = [
         name: "Pastel de Galletas",
         description: "pastel cremoso de galletas con capas de queso",
         price: 70,
-        image: "/pastel_galletas_real.jpeg",
+        image: "/pastel_galletas_sinf.png",
         category: "clasico",
     },
     {
@@ -59,7 +51,7 @@ const cakes: Cake[] = [
         name: "Cheesecake de Turín",
         description: "cremoso cheesecake con chocolate premium Turín",
         price: 85,
-        image: "/cheesecake_nuez_chocolate_1770153824273.png",
+        image: "/cheesecake_turin_nobg.png",
         category: "cheesecake",
     },
     {
@@ -67,7 +59,7 @@ const cakes: Cake[] = [
         name: "Cheesecake de Zarzamora",
         description: "cremoso cheesecake con mermelada de zarzamora",
         price: 70,
-        image: "/cheesecake_zarzamora_real.jpeg",
+        image: "/cheesecake_zarzamora_sinf.png",
         category: "cheesecake",
     },
     {
@@ -75,7 +67,7 @@ const cakes: Cake[] = [
         name: "Cheesecake de Chispas",
         description: "cheesecake suave con chispas de chocolate",
         price: 70,
-        image: "/cheesecake_frambuesa_1770153807007.png",
+        image: "/cheesecake_chispas_nobg.png",
         category: "cheesecake",
     },
     {
@@ -83,7 +75,7 @@ const cakes: Cake[] = [
         name: "Tres Leches",
         description: "bizcocho empapado en tres leches tradicional",
         price: 55,
-        image: "/tres_leches_cake_1770153744949.png",
+        image: "/tres_leches_nobg.png",
         category: "clasico",
     },
     {
@@ -91,7 +83,7 @@ const cakes: Cake[] = [
         name: "Red Velvet",
         description: "terciopelo rojo con suave crema de queso",
         price: 65,
-        image: "/red_velvet_real.jpeg",
+        image: "/red_velvet_nobg.png",
         category: "clasico",
     },
 ];

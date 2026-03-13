@@ -19,7 +19,7 @@ const frappes: Frappe[] = [
         name: "Frapuchino Moka",
         description: "frappe clásico de café y chocolate",
         price: 70,
-        image: "/frappe_moka_ping_ino_delice_1770153933798.png",
+        image: "/frappe_moka_nobg.png",
         category: "chocolate",
     },
     {
@@ -27,7 +27,7 @@ const frappes: Frappe[] = [
         name: "Frapuchino Pingüino",
         description: "deliciosa mezcla de chocolate y crema",
         price: 75,
-        image: "/frappe_moka_ping_ino_delice_1770153933798.png",
+        image: "/frappe_pinguino_nobg.png",
         category: "chocolate",
     },
     {
@@ -35,7 +35,7 @@ const frappes: Frappe[] = [
         name: "Frapuchino Kinder Delice",
         description: "el sabor del pastelito en frappe",
         price: 80,
-        image: "/frappe_moka_ping_ino_delice_1770153933798.png",
+        image: "/frappe_kinder_nobg.png",
         category: "especial",
     },
     {
@@ -43,7 +43,7 @@ const frappes: Frappe[] = [
         name: "Frapuchino Café",
         description: "frappe clásico de café selecto",
         price: 60,
-        image: "/cafe_drink_1769662634728.png",
+        image: "/frappe_cafe_nobg.png",
         category: "cafe",
     },
     {
@@ -51,7 +51,7 @@ const frappes: Frappe[] = [
         name: "Frapuchino Matcha",
         description: "frappe de té verde matcha japonés",
         price: 70,
-        image: "/matcha_drink_1769662602503.png",
+        image: "/frappe_matcha_nobg.png",
         category: "especial",
     },
     {
@@ -59,7 +59,7 @@ const frappes: Frappe[] = [
         name: "Frapuchino Taro",
         description: "frappe cremoso de taro morado",
         price: 70,
-        image: "/taro_drink_1769662618094.png",
+        image: "/frappe_taro_nobg.png",
         category: "especial",
     },
     {
@@ -67,7 +67,7 @@ const frappes: Frappe[] = [
         name: "Frapuchino Mazapán",
         description: "el favorito de cacahuate",
         price: 65,
-        image: "/frappe_mazapan_caramelo_mango_1770153951646.png",
+        image: "/frappe_mazapan_nobg.png",
         category: "especial",
     },
     {
@@ -75,7 +75,7 @@ const frappes: Frappe[] = [
         name: "Frapuchino Ferrero",
         description: "lujo de chocolate y avellana",
         price: 85,
-        image: "/latte_namelaka_1769662647663.png",
+        image: "/frappe_ferrero_nobg.png",
         category: "chocolate",
     },
     {
@@ -83,7 +83,7 @@ const frappes: Frappe[] = [
         name: "Frapuchino Nutella",
         description: "cremosa nutella original",
         price: 75,
-        image: "/latte_namelaka_1769662647663.png",
+        image: "/frappe_nutella_nobg.png",
         category: "chocolate",
     },
     {
@@ -91,7 +91,7 @@ const frappes: Frappe[] = [
         name: "Frapuchino Fresa (Agua)",
         description: "fresa natural refrescante",
         price: 60,
-        image: "/taro_drink_1769662618094.png",
+        image: "/frappe_fresa_nobg.png",
         category: "frutas",
     },
     {
@@ -99,7 +99,7 @@ const frappes: Frappe[] = [
         name: "Frapuchino Fresa (Leche)",
         description: "cremoso de fresa natural",
         price: 65,
-        image: "/taro_drink_1769662618094.png",
+        image: "/frappe_fresa_nobg.png",
         category: "frutas",
     },
     {
@@ -107,7 +107,7 @@ const frappes: Frappe[] = [
         name: "Frapuchino Frutos Rojos (Agua)",
         description: "mezcla de berries con agua",
         price: 60,
-        image: "/taro_drink_1769662618094.png",
+        image: "/frappe_taro_nobg.png",
         category: "frutas",
     },
     {
@@ -115,7 +115,7 @@ const frappes: Frappe[] = [
         name: "Frapuchino Frutos Rojos (Leche)",
         description: "mezcla de berries con leche",
         price: 65,
-        image: "/taro_drink_1769662618094.png",
+        image: "/frappe_taro_nobg.png",
         category: "frutas",
     },
     {
@@ -123,7 +123,7 @@ const frappes: Frappe[] = [
         name: "Frapuchino Turín",
         description: "chocolate premium Turín",
         price: 75,
-        image: "/latte_namelaka_1769662647663.png",
+        image: "/frappe_turin_nobg.png",
         category: "chocolate",
     },
     {
@@ -131,7 +131,7 @@ const frappes: Frappe[] = [
         name: "Frapuchino Hershey",
         description: "clásico chocolate Hershey's",
         price: 70,
-        image: "/latte_namelaka_1769662647663.png",
+        image: "/frappe_hershey_nobg.png",
         category: "chocolate",
     },
     {
@@ -139,7 +139,7 @@ const frappes: Frappe[] = [
         name: "Frapuchino Galleta",
         description: "cookies & cream irresistible",
         price: 70,
-        image: "/latte_namelaka_1769662647663.png",
+        image: "/frappe_galleta_nobg.png",
         category: "especial",
     },
     {
@@ -147,7 +147,7 @@ const frappes: Frappe[] = [
         name: "Frapuchino Mango",
         description: "mango natural (temporada)",
         price: 65,
-        image: "/frappe_mazapan_caramelo_mango_1770153951646.png",
+        image: "/frappe_mango_nobg.png",
         category: "frutas",
     },
     {
@@ -155,7 +155,7 @@ const frappes: Frappe[] = [
         name: "Frapuchino Caramelo",
         description: "dulce caramelo dorado",
         price: 70,
-        image: "/frappe_mazapan_caramelo_mango_1770153951646.png",
+        image: "/frappe_caramelo_nobg.png",
         category: "especial",
     },
 ];

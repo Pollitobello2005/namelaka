@@ -20,7 +20,7 @@ const products: Product[] = [
         name: "Fresas con Crema Chicas",
         description: "Copa pequeña de fresas frescas con crema",
         price: 85,
-        image: "/fresas_con_crema_sizes_mix_1770154006752.png",
+        image: "/fresas_crema_nobg.png",
         category: "fresas",
     },
     {
@@ -28,7 +28,7 @@ const products: Product[] = [
         name: "Fresas con Crema Medianas",
         description: "Copa mediana de fresas frescas con crema",
         price: 95,
-        image: "/fresas_con_crema_sizes_mix_1770154006752.png",
+        image: "/fresas_crema_nobg.png",
         category: "fresas",
     },
     {
@@ -36,7 +36,7 @@ const products: Product[] = [
         name: "Fresas con Crema Grandes",
         description: "Copa grande de fresas frescas con crema",
         price: 110,
-        image: "/fresas_con_crema_sizes_mix_1770154006752.png",
+        image: "/fresas_crema_nobg.png",
         category: "fresas",
     },
     {
@@ -44,7 +44,7 @@ const products: Product[] = [
         name: "Fresas Jumbo para Compartir",
         description: "Porción jumbo de fresas con crema para compartir",
         price: 150,
-        image: "/fresas_con_crema_sizes_mix_1770154006752.png",
+        image: "/fresas_crema_nobg.png",
         category: "fresas",
     },
     // Biónicos
@@ -53,7 +53,7 @@ const products: Product[] = [
         name: "Biónico",
         description: "Mezcla de frutas de temporada con crema y granola",
         price: 70,
-        image: "/bionico_frutos_rojos_mix_1770154025337.png",
+        image: "/bionico_nobg.png",
         category: "bionico",
     },
     {
@@ -61,7 +61,7 @@ const products: Product[] = [
         name: "Biónico de Frutos Rojos",
         description: "Solo berries (fresa, zarzamora, frambuesa) con crema",
         price: 90,
-        image: "/bionico_frutos_rojos_mix_1770154025337.png",
+        image: "/bionico_nobg.png",
         category: "bionico",
     },
 ];

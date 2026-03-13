@@ -19,7 +19,7 @@ const cakes: Cake[] = [
         name: "Pastel de Chocolate",
         description: "pastel de chocolate amargo e intenso",
         price: 80,
-        image: "/pastel_chocolate_nobg.png",
+        image: "/pastel_chocolate_real_nobg.png",
         category: "chocolate",
     },
     {
@@ -27,7 +27,7 @@ const cakes: Cake[] = [
         name: "Pastel de Chocolate Turín",
         description: "capas de crepas con delicioso chocolate Turín",
         price: 85,
-        image: "/pastel_chocolate_turin_nobg.png",
+        image: "/pastel_turin_real_nobg.png",
         category: "chocolate",
     },
     {
@@ -51,7 +51,7 @@ const cakes: Cake[] = [
         name: "Cheesecake de Turín",
         description: "cremoso cheesecake con chocolate premium Turín",
         price: 85,
-        image: "/cheesecake_turin_nobg.png",
+        image: "/cheesecake_turin_real_nobg.png",
         category: "cheesecake",
     },
     {
@@ -67,7 +67,7 @@ const cakes: Cake[] = [
         name: "Cheesecake de Chispas",
         description: "cheesecake suave con chispas de chocolate",
         price: 70,
-        image: "/cheesecake_chispas_nobg.png",
+        image: "/cheesecake_chispas_real_nobg.png",
         category: "cheesecake",
     },
     {
@@ -75,7 +75,7 @@ const cakes: Cake[] = [
         name: "Tres Leches",
         description: "bizcocho empapado en tres leches tradicional",
         price: 55,
-        image: "/tres_leches_nobg.png",
+        image: "/tres_leches_real_nobg.png",
         category: "clasico",
     },
     {

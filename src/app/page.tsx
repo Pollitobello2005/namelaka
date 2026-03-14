@@ -17,7 +17,7 @@ const menuCategories: MenuCategory[] = [
     id: "bebidas",
     name: "Café & Bebidas",
     href: "/bebidas",
-    image: "/bebida_latte_nobg.png",
+    image: "/agua_fresca_botella_nobg.png",
     description: "Artesanal y refrescante",
     delay: 100,
   },
